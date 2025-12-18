@@ -1,0 +1,8 @@
+# Data files
+attention-playground/data/glove.6B.50d.txt
+
+# Rust build artifacts
+target/
+
+# macOS
+.DS_Store

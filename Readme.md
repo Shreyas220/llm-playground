@@ -301,6 +301,19 @@ Our POC demonstrates stages 1-2. Real transformers add stages 3-5 through traini
 
 ## Running the Code
 
+### Download GloVe Embeddings
+
+First, download the pre-trained GloVe embeddings:
+
+```bash
+cd attention-playground
+curl -L -o data/glove.6B.zip https://nlp.stanford.edu/data/glove.6B.zip
+unzip data/glove.6B.zip -d data/ glove.6B.50d.txt
+rm data/glove.6B.zip
+```
+
+### Run the Program
+
 ```bash
 # Analyze a sentence
 cargo run -- "The king and queen ruled the kingdom"
